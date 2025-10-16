@@ -10,8 +10,7 @@ const pool = mysql.createPool({
 });
 
 async function dbConnect(sql, data, printSql) {
-    console.log("dfssdfsd");
-    
+    console.log(mysql.format(sql, data))
     let [result] = await pool.query(sql, data);
     console.log(result,'resultresult');
     
